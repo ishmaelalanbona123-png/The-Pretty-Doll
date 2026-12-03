@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pretty Doll Essentials</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>The Pretty Doll Essentials</h1>
+        <p>Your one-stop shop for all your girly needs!</p>
+        <input type="search" id="search" placeholder="Search products..." aria-label="Search products">
+        <button id="cart-btn" aria-label="Open cart"> 
+           🛒 <span id="cart-count">0</span>
+        </button>
+    </header>
+    <main>
+        <section id="Products">
+            <h2>Our Products</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="images/Fruity lip balm in 3 flavors.jpeg" alt="Product 1">
+                    <h3>Fruity Lip Balm</h3>
+                    <p>Delicious fruity flavors for your lips!</p>
+                    <span class="price">GHC 7.00</span>
+                    <button class="add-to-cart" data-product-id="1">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/Stretchy head band.jpeg" alt="Product 2">
+                    <h3>Stretchy Head Band</h3>
+                    <p>Keep your hair in place with our stylish headbands!</p>
+                    <span class="price">GHC 5.00</span>
+                    <button class="add-to-cart" data-product-id="2">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/compressed towel.jpeg" alt="Product 3">
+                    <h3>Compressed towel small size</h3>
+                    <p>Compact and convenient for travel!</p>
+                    <span class="price">GHC 3.00</span>
+                    <button class="add-to-cart" data-product-id="3">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/phone grip.jpeg" alt="Product 4">
+                    <h3>Phone Grip</h3>
+                    <p>Secure your phone with our non-slip grip!</p>
+                    <span class="price">GHC 12.00</span>
+                    <button class="add-to-cart" data-product-id="4">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/lip gloss.jpeg" alt="Product 5">
+                    <h3>Lip Gloss</h3>
+                    <p>Shiny and smooth lips with our lip gloss!</p>
+                    <span class="price">GHC 12.00</span>
+                    <button class="add-to-cart" data-product-id="5">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/petal soap.jpeg" alt="Product 6">
+                    <h3>Petal Paper Soap</h3>
+                    <p>Beautiful and fragrant soap for your hands!</p>
+                    <span class="price">GHC 5.00</span>
+                    <button class="add-to-cart" data-product-id="6">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/scrunchies.jpeg" alt="Product 7">
+                    <h3>Scrunchies</h3>
+                    <p>Keep your hair stylish with our colorful scrunchies!</p>
+                    <span class="price">GHC 5.00</span>
+                    <button class="add-to-cart" data-product-id="7">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/shower cap.jpeg" alt="Product 8">
+                    <h3>Shower Cap</h3>
+                    <p>Protect your hair while showering with our comfortable shower cap!</p>
+                    <span class="price">GHC 10.00</span>
+                    <button class="add-to-cart" data-product-id="8">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/mirror.jpeg" alt="Product 9">
+                    <h3>Flower Shaped Mirror</h3>
+                    <p>Add a touch of elegance to your bathroom with our flower-shaped mirror!</p>
+                    <span class="price">GHC 20.00</span>
+                    <button class="add-to-cart" data-product-id="9">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/sponge.jpeg" alt="Product 10">
+                    <h3>Soft Bath Sponge</h3>
+                    <p>Gentle and effective cleansing with our soft bath sponge!</p>
+                    <span class="price">GHC 12.00</span>
+                    <button class="add-to-cart" data-product-id="10">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/face brush.jpeg" alt="Product 11">
+                    <h3>Silicone Face Brush</h3>
+                    <p>Delicate and effective cleansing with our silicone face brush!</p>
+                    <span class="price">GHC 20.00</span>
+                    <button class="add-to-cart" data-product-id="11">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/cup.jpeg" alt="Product 12">
+                    <h3>Ice Cup With Straw</h3>
+                    <p>Stay cool and hydrated with our ice cup with straw!</p>
+                    <span class="price">GHC 55.00</span>
+                    <button class="add-to-cart" data-product-id="12">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/diffuser.jpeg" alt="Product 13">
+                    <h3>Fruity Diffuser</h3>
+                    <p>Fill your space with a delightful fruity scent using our diffuser!</p>
+                    <span class="price">GHC 35.00</span>
+                    <button class="add-to-cart" data-product-id="13">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/face mask.jpeg" alt="Product 14">
+                    <h3>Sadoer Face Mask</h3>
+                    <p>Experience the benefits of our Sadoer face mask!</p>
+                    <span class="price">GHC 3.00</span>
+                    <button class="add-to-cart" data-product-id="14">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/gloves.jpeg" alt="Product 15">
+                    <h3>Exfoliating Gloves</h3>
+                    <p>Remove dead skin cells and reveal smoother skin with our exfoliating gloves!</p>
+                    <span class="price">GHC 15.00</span>
+                    <button class="add-to-cart" data-product-id="15">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/cosmetic bottle.jpeg" alt="Product 16">
+                    <h3>Cosmetic Bottle Set</h3>
+                    <p>Keep your cosmetics organized and accessible with our cosmetic bottle set!</p>
+                    <span class="price">GHC 28.00</span>
+                    <button class="add-to-cart" data-product-id="16">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/jewelry box.jpeg" alt="Product 17">
+                    <h3>Jewelry Box</h3>
+                    <p>Store your precious jewelry in our elegant jewelry box!</p>
+                    <span class="price">GHC 28.00</span>
+                    <button class="add-to-cart" data-product-id="17">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/hot comb.jpeg" alt="Product 18">
+                    <h3>Hot Comb</h3>
+                    <p>Style your hair with our professional-grade hot comb!</p>
+                    <span class="price">GHC 95.00</span>
+                    <button class="add-to-cart" data-product-id="18">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/mouth wash.jpeg" alt="Product 19">
+                    <h3>Sadoer Mouth Wash</h3>
+                    <p>Keep your mouth fresh and clean with our Sadoer mouth wash!</p>
+                    <span class="price">GHC 28.00</span>
+                    <button class="add-to-cart" data-product-id="19">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/hand cream.jpeg" alt="Product 20">
+                    <h3>Vaseline Hand Cream</h3>
+                    <p>Keep your hands soft and moisturized with our Vaseline hand cream!</p>
+                    <span class="price">GHC 10.00</span>
+                    <button class="add-to-cart" data-product-id="20">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/tripod.jpg" alt="Product 21">
+                    <h3>Tripod Stand</h3>
+                    <p>Capture steady shots with our 180cm long with built-in bluetooth with remote control tripod stand!</p>
+                    <span class="price">GHC 145.00</span>
+                    <button class="add-to-cart" data-product-id="21">Add to Cart</button>
+                </article>
+                <article class="card">
+                    <img src="images/clip.jpeg" alt="Product 22">
+                    <h3>Phone Clip Ring Light</h3>
+                    <p>Enhance your phone's lighting with our convenient clip ring light!</p>
+                    <span class="price">GHC 55.00</span>
+                    <button class="add-to-cart" data-product-id="22">Add to Cart</button>
+                </article>
+            </div>
+            <p id="no-results" style="display:none; text-align:center;">No Products Found.</p>
+        
+
+        </section>
+    </main>
+    <footer class="footer">
+        <p>The Pretty Doll Essentials|Adjiringanor, Accra|Open Monday - Saturday: 9AM - 6PM</p>
+    </footer>
+    <aside id="cart-drawer" aria-hidden="true">
+        <div class="drawer-head">
+        <h2>Your Cart</h2>
+        <button id="cart-close" aria-label="Close cart">✖</button>
+        </div>
+        <ul id="cart-items"></ul>
+        <div class="drawer-foot">
+            <strong>Total: GHC <span id="cart-total">0.00</span></strong>
+            <button id="checkout">Checkout</button>
+        </div>
+    </aside>
+    <div id="cart-overlay"></div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
